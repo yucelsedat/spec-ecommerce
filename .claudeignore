@@ -1,0 +1,41 @@
+# ── Build & Generated Output ──────────────────────────────────────────────────
+.next/
+out/
+dist/
+build/
+node_modules/
+
+# ── Database ──────────────────────────────────────────────────────────────────
+prisma/*.db
+prisma/*.db-journal
+
+# ── Playwright Artifacts ──────────────────────────────────────────────────────
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ── Test Coverage ─────────────────────────────────────────────────────────────
+coverage/
+
+# ── TypeScript Cache ──────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+
+# ── OS & Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Secrets (should not be read by Claude) ────────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ── Package Lock (too large, not useful for Claude) ───────────────────────────
+package-lock.json
+
+# ── Next.js auto-generated types ──────────────────────────────────────────────
+next-env.d.ts
